@@ -1,0 +1,35 @@
+:root {
+    --header-height: 60px;
+    --primary-color: #a78128;
+    --primary-color-hover: #886c21;
+    --primary-color-light: #fff8e7;
+    --primary-color-mid: #deca8e;
+}
+
+html,
+body,
+#root,
+.app-container {
+    height: 100%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100% !important;
+}
+
+.layout-body {
+    display: flex;
+    height: 100%;
+    min-height: 100vh-var(--header-height);
+}
+
+.page-content {
+    flex: 1;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
